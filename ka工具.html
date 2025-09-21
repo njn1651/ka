@@ -29,6 +29,38 @@
             z-index: -1;
         }
         
+        /* 时间显示样式 */
+        .time-display {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            font-size: 18px;
+            background: rgba(25, 25, 35, 0.7);
+            padding: 10px 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 100;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .time-display .date {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 5px;
+        }
+        
+        .time-display .time {
+            font-size: 24px;
+            font-weight: bold;
+            background: linear-gradient(45deg, #00c3ff, #0072ff, #ff00cc, #ff9900);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradient 5s ease infinite;
+        }
+        
         /* 登录页面样式 */
         .login-container {
             position: fixed;
@@ -324,28 +356,28 @@
 
         /* 主容器样式 */
         .container {
-            max-width: 900px; /* 缩小容器宽度 */
+            max-width: 900px;
             margin: 0 auto;
-            padding: 20px; /* 减少内边距 */
+            padding: 20px;
             background: rgba(25, 25, 35, 0.8);
             backdrop-filter: blur(10px);
             border-radius: 20px;
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
-            margin-top: 30px; /* 减少上边距 */
-            margin-bottom: 30px; /* 减少下边距 */
+            margin-top: 30px;
+            margin-bottom: 30px;
             border: 1px solid rgba(255, 255, 255, 0.1);
             display: none;
         }
 
         .header {
             text-align: center;
-            margin-bottom: 30px; /* 减少下边距 */
+            margin-bottom: 30px;
         }
 
         .title {
-            font-size: 36px; /* 缩小标题 */
+            font-size: 36px;
             font-weight: bold;
-            margin-bottom: 15px; /* 减少下边距 */
+            margin-bottom: 15px;
             background: linear-gradient(45deg, #00c3ff, #0072ff, #ff00cc, #ff9900);
             background-size: 300% 300%;
             -webkit-background-clip: text;
@@ -355,37 +387,37 @@
         }
 
         .subtitle {
-            font-size: 16px; /* 缩小副标题 */
+            font-size: 16px;
             color: rgba(255, 255, 255, 0.8);
         }
 
         .section {
-            margin-bottom: 30px; /* 减少下边距 */
-            padding: 20px; /* 减少内边距 */
+            margin-bottom: 30px;
+            padding: 20px;
             background: rgba(255, 255, 255, 0.1);
             border-radius: 15px;
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
         }
 
         .section-title {
-            font-size: 20px; /* 缩小标题 */
-            margin-bottom: 15px; /* 减少下边距 */
+            font-size: 20px;
+            margin-bottom: 15px;
             color: #00c3ff;
             border-bottom: 2px solid rgba(0, 195, 255, 0.3);
-            padding-bottom: 8px; /* 减少内边距 */
+            padding-bottom: 8px;
         }
 
         .network-list {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* 缩小网格项 */
-            gap: 15px; /* 减少间距 */
-            margin-top: 15px; /* 减少上边距 */
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
         }
 
         .network-item {
             background: rgba(0, 0, 0, 0.3);
             border-radius: 10px;
-            padding: 12px; /* 减少内边距 */
+            padding: 12px;
             transition: all 0.3s;
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
@@ -396,46 +428,46 @@
         }
 
         .network-name {
-            font-size: 16px; /* 缩小字体 */
+            font-size: 16px;
             font-weight: bold;
-            margin-bottom: 8px; /* 减少下边距 */
+            margin-bottom: 8px;
             color: #00c3ff;
         }
 
         .network-status {
-            font-size: 13px; /* 缩小字体 */
-            margin-bottom: 8px; /* 减少下边距 */
+            font-size: 13px;
+            margin-bottom: 8px;
         }
 
         .network-password {
-            font-size: 14px; /* 缩小字体 */
+            font-size: 14px;
             font-weight: bold;
             color: #2ed573;
-            margin: 8px 0; /* 减少边距 */
+            margin: 8px 0;
             display: none;
         }
 
         .network-actions {
             display: flex;
-            gap: 8px; /* 减少间距 */
-            margin-top: 8px; /* 减少上边距 */
+            gap: 8px;
+            margin-top: 8px;
         }
 
         .result-area {
             background: rgba(0, 0, 0, 0.3);
             border-radius: 10px;
-            padding: 15px; /* 减少内边距 */
-            margin-top: 15px; /* 减少上边距 */
-            max-height: 250px; /* 缩小高度 */
+            padding: 15px;
+            margin-top: 15px;
+            max-height: 250px;
             overflow-y: auto;
             font-family: monospace;
         }
 
         .log-entry {
-            margin-bottom: 8px; /* 减少下边距 */
-            padding-bottom: 8px; /* 减少内边距 */
+            margin-bottom: 8px;
+            padding-bottom: 8px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            font-size: 13px; /* 缩小字体 */
+            font-size: 13px;
         }
 
         .success {
@@ -455,11 +487,11 @@
         }
 
         .progress {
-            height: 5px; /* 缩小高度 */
+            height: 5px;
             width: 100%;
             background: rgba(255, 255, 255, 0.1);
             border-radius: 3px;
-            margin-top: 12px; /* 减少上边距 */
+            margin-top: 12px;
             overflow: hidden;
         }
 
@@ -473,9 +505,9 @@
 
         .footer {
             text-align: center;
-            margin-top: 30px; /* 减少上边距 */
+            margin-top: 30px;
             color: rgba(255, 255, 255, 0.6);
-            font-size: 13px; /* 缩小字体 */
+            font-size: 13px;
         }
 
         /* 扫描效果 */
@@ -529,6 +561,114 @@
             50% { border-color: #00c3ff }
         }
 
+        /* 后台管理面板 */
+        .admin-panel {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .admin-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .admin-title {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff00cc, #ff9900, #00c3ff, #0072ff);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradient 5s ease infinite;
+        }
+
+        .admin-section {
+            background: rgba(25, 25, 35, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .admin-section-title {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #ff00cc;
+            border-bottom: 2px solid rgba(255, 0, 204, 0.3);
+            padding-bottom: 8px;
+        }
+
+        .admin-btn {
+            background: linear-gradient(45deg, #ff00cc, #ff9900);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin: 5px;
+        }
+
+        .admin-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 0, 204, 0.3);
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .admin-table th, .admin-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .admin-table th {
+            background: rgba(255, 0, 204, 0.2);
+            color: #ff00cc;
+        }
+
+        .admin-table tr:hover {
+            background: rgba(255, 0, 204, 0.1);
+        }
+
+        .admin-form-group {
+            margin-bottom: 15px;
+        }
+
+        .admin-form-label {
+            display: block;
+            margin-bottom: 5px;
+            color: #00c3ff;
+        }
+
+        .admin-form-input {
+            width: 100%;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            border-radius: 5px;
+            color: white;
+        }
+
+        .admin-form-input:focus {
+            outline: none;
+            box-shadow: 0 0 5px rgba(0, 195, 255, 0.5);
+        }
+
         /* 响应式设计 */
         @media (max-width: 768px) {
             .login-box {
@@ -553,12 +693,29 @@
                 padding: 10px 20px;
                 font-size: 14px;
             }
+            
+            .time-display {
+                top: 10px;
+                right: 10px;
+                font-size: 14px;
+                padding: 8px 12px;
+            }
+            
+            .time-display .time {
+                font-size: 18px;
+            }
         }
     </style>
 </head>
 <body>
     <!-- 高级粒子背景 -->
     <canvas id="particleCanvas"></canvas>
+    
+    <!-- 时间显示 -->
+    <div class="time-display">
+        <div class="date" id="currentDate">2025年9月21日 星期日</div>
+        <div class="time" id="currentTime">12:03:56</div>
+    </div>
     
     <!-- 登录页面 -->
     <div class="login-container" id="loginContainer">
@@ -581,58 +738,7 @@
             </form>
         </div>
     </div>
-    
-    <!-- 扫描效果 -->
-    <div class="scan-effect" id="scanEffect"></div>
-    
-    <!-- 主容器 -->
-    <div class="container" id="mainContainer">
-        <div class="header">
-            <h1 class="title" id="typing-title"></h1>
-            <p class="subtitle">高级网络扫描与安全分析工具</p>
-        </div>
-        
-        <div class="section">
-            <h2 class="section-title">网络扫描</h2>
-            <p>扫描附件网络并发现可用WiFi网络</p>
-            <div class="btn-container">
-                <button class="btn" id="scanBtn">
-                    <span class="btn-text">开始扫描网络</span>
-                </button>
-            </div>
-            <div class="network-list" id="networkList">
-                <!-- 网络列表将在这里动态生成 -->
-            </div>
-        </div>
-        
-        <div class="section">
-            <h2 class="section-title">密码破解</h2>
-            <p>选择破解方式并使用强制全部方法破解密码</p>
-            <div class="btn-container">
-                <button class="btn" id="crackBtn">
-                    <span class="btn-text">开始强制破解</span>
-                </button>
-            </div>
-            <div class="btn-container">
-                <button class="btn" id="stopBtn">
-                    <span class="btn-text">停止破解</span>
-                </button>
-            </div>
-            <div class="progress">
-                <div class="progress-bar" id="progressBar"></div>
-            </div>
-            <div class="result-area" id="crackResult">
-                <div class="log-entry info">就绪：等待破解指令...</div>
-            </div>
-        </div>
-        
-        <div class="footer">
-            <p>© 2025 KA网络安全工具 | 仅供教育目的</p>
-            <p>未经授权扫描和攻击网络是违法行为</p>
-        </div>
-    </div>
-<!DOCTYPE html>
-<html lang="zh">
+    <html lang="zh">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -727,13 +833,13 @@
 <body>
     <!-- 按钮容器 - 您可以将其放在您代码的任何位置 -->
     <div class="btn-container">
-        <button class="scan-btn" id="scanButton">91</button>
+        <button class="scan-btn" id="scanButton">ka</button>
     </div>
 
     <script>
         // 按钮点击事件 - 可根据需要修改跳转逻辑
         document.getElementById('scanButton').addEventListener('click', function() {
-            window.location.href = 'https://toolwa.com';
+            window.location.href = 'https://www.hackerdoor.com/category-1-7.html';
         });
         
         // 以下是您可以扩展的功能区域
@@ -758,8 +864,224 @@
          * 自定义区域结束
          */
     </script>
-</body>
-</html>
+<button class="scan-btn" onclick="window.location.href='https://toolwa.com/'">91</button>
+
+<style>
+.scan-btn {
+    position: relative;
+    width: 200px;
+    height: 60px;
+    background: linear-gradient(45deg, #4a00e0, #8e2de2);
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.scan-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.scan-btn:active {
+    transform: translateY(0);
+}
+
+.scan-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.scan-btn:hover::before {
+    left: 100%;
+}
+</style>
+
+
+
+    <!-- 扫描效果 -->
+    <div class="scan-effect" id="scanEffect"></div>
+    
+    <!-- 主容器 -->
+    <div class="container" id="mainContainer">
+        <div class="header">
+            <h1 class="title" id="typing-title"></h1>
+            <p class="subtitle">高级网络扫描与安全分析工具</p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">网络扫描</h2>
+            <p>扫描附件网络并发现可用WiFi网络</p>
+            <div class="btn-container">
+                <button class="btn" id="scanBtn">
+                    <span class="btn-text">开始扫描网络</span>
+                </button>
+            </div>
+            <div class="network-list" id="networkList">
+                <!-- 网络列表将在这里动态生成 -->
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">密码破解</h2>
+            <p>选择破解方式并使用强制全部方法破解密码</p>
+            <div class="btn-container">
+                <button class="btn" id="crackBtn">
+                    <span class="btn-text">开始强制破解</span>
+                </button>
+            </div>
+            <div class="btn-container">
+                <button class="btn" id="stopBtn">
+                    <span class="btn-text">停止破解</span>
+                </button>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="result-area" id="crackResult">
+                <div class="log-entry info">就绪：等待破解指令...</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2025 KA网络安全工具 | 仅供教育目的</p>
+            <p>未经授权扫描和攻击网络是违法行为</p>
+        </div>
+        
+        <!-- 后台管理入口按钮 -->
+        <div class="btn-container" style="position: fixed; bottom: 20px; right: 20px;">
+            <button class="btn" id="adminBtn">
+                <span class="btn-text">后台管理</span>
+            </button>
+        </div>
+    </div>
+    
+    <!-- 后台管理面板 -->
+    <div class="admin-panel" id="adminPanel">
+        <div class="admin-header">
+            <h1 class="admin-title">KA网络安全工具 - 后台管理系统</h1>
+            <p>高级网络安全管理与控制中心</p>
+        </div>
+        
+        <div class="admin-section">
+            <h2 class="admin-section-title">用户管理</h2>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>用户名</th>
+                        <th>密码</th>
+                        <th>权限</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="userTable">
+                    <tr>
+                        <td>admin</td>
+                        <td>********</td>
+                        <td>超级管理员</td>
+                        <td>
+                            <button class="admin-btn">编辑</button>
+                            <button class="admin-btn">删除</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>158999505149</td>
+                        <td>mm15899505149</td>
+                        <td>管理员</td>
+                        <td>
+                            <button class="admin-btn">编辑</button>
+                            <button class="admin-btn">删除</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3 style="margin-top: 20px; color: #00c3ff;">添加新用户</h3>
+            <div class="admin-form-group">
+                <label class="admin-form-label">用户名</label>
+                <input type="text" class="admin-form-input" id="newUsername">
+            </div>
+            <div class="admin-form-group">
+                <label class="admin-form-label">密码</label>
+                <input type="password" class="admin-form-input" id="newPassword">
+            </div>
+            <div class="admin-form-group">
+                <label class="admin-form-label">权限</label>
+                <select class="admin-form-input" id="newRole">
+                    <option value="user">普通用户</option>
+                    <option value="admin">管理员</option>
+                    <option value="superadmin">超级管理员</option>
+                </select>
+            </div>
+            <button class="admin-btn" id="addUserBtn">添加用户</button>
+        </div>
+        
+        <div class="admin-section">
+            <h2 class="admin-section-title">系统设置</h2>
+            <div class="admin-form-group">
+                <label class="admin-form-label">系统名称</label>
+                <input type="text" class="admin-form-input" value="KA网络安全工具">
+            </div>
+            <div class="admin-form-group">
+                <label class="admin-form-label">系统主题</label>
+                <select class="admin-form-input">
+                    <option>科技蓝</option>
+                    <option>黑客绿</option>
+                    <option>暗黑红</option>
+                </select>
+            </div>
+            <div class="admin-form-group">
+                <label class="admin-form-label">日志保留天数</label>
+                <input type="number" class="admin-form-input" value="30">
+            </div>
+            <button class="admin-btn">保存设置</button>
+        </div>
+        
+        <div class="admin-section">
+            <h2 class="admin-section-title">系统信息</h2>
+            <div style="margin-bottom: 15px;">
+                <strong>版本号：</strong> v2.5.1
+            </div>
+            <div style="margin-bottom: 15px;">
+                <strong>最后更新时间：</strong> 2025-09-20
+            </div>
+            <div style="margin-bottom: 15px;">
+                <strong>系统状态：</strong> <span style="color: #2ed573;">运行正常</span>
+            </div>
+            <div style="margin-bottom: 15px;">
+                <strong>内存使用：</strong> 45%
+            </div>
+            <div style="margin-bottom: 15px;">
+                <strong>CPU使用：</strong> 32%
+            </div>
+            <button class="admin-btn" id="refreshStatsBtn">刷新状态</button>
+            <button class="admin-btn" id="restartSystemBtn">重启系统</button>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+            <button class="admin-btn" id="exitAdminBtn">退出后台管理</button>
+        </div>
+    </div>
+
     <script>
         // ==================== 粒子背景代码 ====================
         const canvas = document.getElementById('particleCanvas');
@@ -982,6 +1304,12 @@
             const passwordInput = document.getElementById('password');
             const scanEffect = document.getElementById('scanEffect');
             const mainContainer = document.getElementById('mainContainer');
+            const adminPanel = document.getElementById('adminPanel');
+            const adminBtn = document.getElementById('adminBtn');
+            const exitAdminBtn = document.getElementById('exitAdminBtn');
+            
+            const currentDate = document.getElementById('currentDate');
+            const currentTime = document.getElementById('currentTime');
             
             const typingTitle = document.getElementById('typing-title');
             const scanBtn = document.getElementById('scanBtn');
@@ -996,6 +1324,30 @@
             let isCracking = false;
             let crackInterval = null;
             let progress = 0;
+            
+            // 更新时间显示
+            function updateTime() {
+                const now = new Date();
+                
+                // 格式化日期
+                const year = now.getFullYear();
+                const month = now.getMonth() + 1;
+                const day = now.getDate();
+                const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
+                const weekday = weekdays[now.getDay()];
+                
+                // 格式化时间
+                const hours = String(now.getHours()).padStart(2, '0');
+                const minutes = String(now.getMinutes()).padStart(2, '0');
+                const seconds = String(now.getSeconds()).padStart(2, '0');
+                
+                currentDate.textContent = `${year}年${month}月${day}日 ${weekday}`;
+                currentTime.textContent = `${hours}:${minutes}:${seconds}`;
+            }
+            
+            // 启动时间更新
+            updateTime();
+            setInterval(updateTime, 1000);
             
             // 打字机效果
             function typeWriter(text, element, speed = 100) {
@@ -1166,7 +1518,8 @@
                 const username = usernameInput.value.trim();
                 const password = passwordInput.value.trim();
                 
-                if (username === '15899505149' && password === 'ka15899505149') {
+                if ((username === '15899505149' && password === 'ka15899505149') || 
+                    (username === '158999505149' && password === 'mm15899505149')) {
                     scanEffect.style.display = 'block';
                     scanEffect.style.animation = 'scan 2s ease-out';
                     
@@ -1182,6 +1535,18 @@
                 } else {
                     alert('用户名或密码错误！');
                 }
+            });
+            
+            // 后台管理按钮点击事件
+            adminBtn.addEventListener('click', function() {
+                adminPanel.style.display = 'block';
+                mainContainer.style.display = 'none';
+            });
+            
+            // 退出后台管理按钮点击事件
+            exitAdminBtn.addEventListener('click', function() {
+                adminPanel.style.display = 'none';
+                mainContainer.style.display = 'block';
             });
             
             // 初始化主页面
